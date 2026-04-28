@@ -1,0 +1,6 @@
+{
+  "name": "Binary Grid",
+  "description": "A minimalist binary logic puzzle game where you fill grids with 0s and 1s following strict mathematical rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
